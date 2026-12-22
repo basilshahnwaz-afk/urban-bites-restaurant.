@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>URBAN BITES | Burger House</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{background:#111;color:#fff;font-family:Arial,sans-serif}
+nav{background:#151515;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-size:25px;font-weight:900;color:#ff9b32}
+nav a{color:white;text-decoration:none;margin-left:17px;font-size:13px}
+.hero{min-height:540px;display:flex;align-items:center;padding:70px 8%;background:linear-gradient(90deg,#111e,#1113),url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1400') center/cover}
+.hero div{max-width:550px}
+.tag{color:#ff9b32;letter-spacing:4px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(48px,9vw,78px);line-height:1.05;margin:20px 0}
+.hero p{color:#ddd;line-height:1.7}
+.btn{display:inline-block;background:#ff9b32;color:#17110b;padding:15px 24px;text-decoration:none;font-weight:bold;font-size:13px;margin-top:25px;border-radius:4px}
+section{padding:75px 8%;text-align:center}
+h2{font-size:36px;margin-bottom:12px}
+.sub{color:#aaa;margin-bottom:35px;font-size:14px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;text-align:left}
+.item{background:#202020;border-radius:7px;overflow:hidden;transition:.2s}
+.item:hover{transform:translateY(-5px)}
+.item img{width:100%;height:200px;object-fit:cover}
+.item h3{padding:15px 15px 8px}
+.item p{padding:0 15px;color:#bbb;font-size:13px;line-height:1.5}
+.price{padding:13px 15px;color:#ff9b32;font-weight:bold}
+.special{background:#20180f}
+.special p{color:#ddd;line-height:1.8;margin-top:15px}
+.about p{max-width:650px;margin:auto;color:#bbb;line-height:1.8}
+.reviews{background:#1b1b1b}
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.review{background:#252525;padding:25px;border-radius:6px;color:#ddd;line-height:1.7;font-size:14px}
+.stars{color:#ff9b32;font-size:20px}
+.contact{background:#21170e}
+.contact p{color:#ddd;margin-top:15px}
+footer{background:#080808;padding:25px;text-align:center;color:#aaa;font-size:12px;line-height:2}
+.wa{position:fixed;bottom:20px;right:15px;background:#25D366;color:white;text-decoration:none;padding:15px 19px;border-radius:35px;font-size:13px;font-weight:bold;z-index:20}
+@media(max-width:480px){nav{padding:17px 5%}.logo{font-size:20px}nav a{font-size:11px;margin-left:8px}section{padding:60px 6%}}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">URBAN BITES.</div>
+<div>
+<a href="#menu">MENU</a>
+<a href="#about">ABOUT</a>
+<a href="#contact">CONTACT</a>
+</div>
+</nav>
+
+<header class="hero">
+<div>
+<div class="tag">FRESH. BOLD. UNFORGETTABLE.</div>
+<h1>BIG TASTE.<br>BIGGER CRAVINGS.</h1>
+<p>Juicy burgers, crispy fries and delicious moments. Welcome to your new favourite burger spot.</p>
+<a class="btn" href="#menu">EXPLORE OUR MENU →</a>
+</div>
+</header>
+
+<section id="menu">
+<h2>THE MENU</h2>
+<p class="sub">Made for serious food lovers.</p>
+<div class="menu">
+<div class="item">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Classic burger">
+<h3>Classic Smash Burger</h3>
+<p>Juicy patty, fresh lettuce, cheese and our signature sauce.</p>
+<div class="price">PKR 850</div>
+</div>
+<div class="item">
+<img src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?w=600" alt="Double burger">
+<h3>Double Cheese Burger</h3>
+<p>Double the beef, double the cheese, double the happiness.</p>
+<div class="price">PKR 1,150</div>
+</div>
+<div class="item">
+<img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600" alt="French fries">
+<h3>Crispy Golden Fries</h3>
+<p>Golden, crispy and perfectly seasoned.</p>
+<div class="price">PKR 350</div>
+</div>
+<div class="item">
+<img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=600" alt="Chicken burger">
+<h3>Crispy Chicken Burger</h3>
+<p>Crispy chicken with fresh toppings and creamy sauce.</p>
+<div class="price">PKR 750</div>
+</div>
+</div>
+</section>
+
+<section class="special">
+<div class="tag">THE URBAN SPECIAL</div>
+<h2>HUNGER? WE GOT YOU.</h2>
+<p>Big flavours. Fresh ingredients. Food worth coming back for.</p>
+<a class="btn" href="#contact">ORDER YOUR FAVOURITE</a>
+</section>
+
+<section class="about" id="about">
+<h2>OUR STORY</h2>
+<p>At Urban Bites, we believe great food brings people together. This fictional restaurant concept is built around bold flavours, good vibes and unforgettable burger moments.</p>
+</section>
+
+<section class="reviews">
+<h2>WHAT PEOPLE SAY</h2>
+<p class="sub">Sample testimonials for this demo.</p>
+<div class="review-grid">
+<div class="review"><div class="stars">★★★★★</div>"Big burgers and even bigger flavour!"<br><b>— Demo Customer</b></div>
+<div class="review"><div class="stars">★★★★★</div>"My kind of comfort food."<br><b>— Demo Customer</b></div>
+<div class="review"><div class="stars">★★★★★</div>"Definitely worth trying."<br><b>— Demo Customer</b></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>READY TO EAT?</h2>
+<p>Place your order and satisfy those cravings.</p>
+<a class="btn" href="https://wa.me/923001234567?text=Hi%20Urban%20Bites%2C%20I%20want%20to%20place%20an%20order">ORDER ON WHATSAPP</a>
+</section>
+
+<footer>
+<b>URBAN BITES.</b><br>
+BIG TASTE. BIGGER CRAVINGS.<br>
+© 2026 Urban Bites · Demo by AZAN Creative Studio
+</footer>
+
+<a class="wa" href="https://wa.me/923001234567?text=Hi%20Urban%20Bites%2C%20I%20want%20to%20place%20an%20order">💬 ORDER NOW</a>
+
+</body>
+</html>
